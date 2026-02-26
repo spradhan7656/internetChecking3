@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "646787017478",
+    "project_id": "testingmypro-1e1db",
+    "storage_bucket": "testingmypro-1e1db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646787017478:android:a6e98c9f7c2753c6a44c87",
+        "android_client_info": {
+          "package_name": "com.example.internetchecking2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRsCD4sD34x9vGP9G-Xgd605SUlbvyHXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
